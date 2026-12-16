@@ -28,6 +28,10 @@ button{display:block;width:100%;margin-top:24px;border:1px solid #8ce5ff;border-
 <div class="field wide"><label for="about">6. Расскажите о себе</label><textarea id="about" name="about" required placeholder="Расскажите немного о себе..."></textarea></div>
 <div class="field wide"><label for="reason">7. Почему вы хотите стать канцлером?</label><textarea id="reason" name="reason" required placeholder="Ваша мотивация..."></textarea></div>
 <div class="field wide"><label>8. Готовы ли вы стать канцлером?</label><div class="choice"><label><input type="radio" name="ready" value="Да" required> Да</label><label><input type="radio" name="ready" value="Нет"> Нет</label></div></div>
+<div class="field wide">
+  <label for="discord">9. Ваш Discord:</label>
+  <input id="discord" name="discord" required placeholder="Ваш Discord username">
+</div>
 </div><button id="submit" type="submit">Отправить заявление</button><div id="status" role="status" aria-live="polite"></div><p class="note">Ответы отправляются владельцу через Telegram-бота.</p></form></section><footer>QUIZ TEAM · Ледяное королевство</footer></main>
 <script>
 const form=document.getElementById('application'), button=document.getElementById('submit'), status=document.getElementById('status');
