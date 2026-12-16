@@ -4,7 +4,7 @@ export default async function handler(req, res) {
   const chatId = process.env.TELEGRAM_CHAT_ID;
   if (!token || !chatId) return res.status(500).json({ error: "Telegram ещё не настроен. Владелец сайта должен добавить переменные окружения." });
 
-  const { name, age, location, clan, time, about, reason, ready } = req.body || {};
+  const { name, age, location, clan, time, about, reason, ready, discord } = req.body || {};
   const fields = [name, age, location, clan, time, about, reason, ready];
   if (fields.some(v => typeof v !== "string" || !v.trim()) || String(name).length > 150 || String(about).length > 3000 || String(reason).length > 3000) {
     return res.status(400).json({ error: "Проверьте, что все поля заполнены корректно." });
