@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a3b">
+  <title>QUIZ TEAM — Заявление на пост канцлера</title>
+  <style>
+    :root{--bg:#06142e;--panel:#0b2147;--panel2:#102d5c;--blue:#18bfff;--ice:#a9eaff;--text:#edf8ff;--muted:#a9c5df;--line:#24558b}
+    *{box-sizing:border-box} body{margin:0;color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#123c78 0%,#071a3b 48%,#030b1c 100%);min-height:100vh}
+    .wrap{width:min(1040px,calc(100% - 28px));margin:28px auto 60px}
+    .banner{overflow:hidden;border:1px solid #3476b5;border-radius:20px;box-shadow:0 18px 55px #0008,0 0 35px #0aaeff22;background:#081b3b}
+    .banner img{display:block;width:100%;height:auto;max-height:430px;object-fit:cover}
+    .brand{text-align:center;padding:24px 12px 8px;letter-spacing:.22em;color:var(--ice);font-weight:800;text-shadow:0 0 18px #00aaff66}
+    .intro{text-align:center;color:var(--muted);margin:0 auto 24px;max-width:680px}
+    .card{background:linear-gradient(145deg,#0c2450f5,#071a39f5);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,38px);box-shadow:0 20px 60px #0006}
+    h1{margin:0 0 8px;text-align:center;font-size:clamp(25px,4vw,36px);color:var(--ice);text-shadow:0 0 18px #14aaff55}
+    .sub{text-align:center;color:var(--muted);margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .field{display:flex;flex-direction:column;gap:8px}.wide{grid-column:1/-1}
+    label{font-weight:650;color:#d9f3ff}
+    input,textarea{width:100%;border:1px solid #28588d;border-radius:11px;background:#061633;color:var(--text);padding:13px 14px;font:inherit;outline:none;transition:.2s}
+    input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #18bfff22}
+    textarea{min-height:112px;resize:vertical} input::placeholder,textarea::placeholder{color:#7898b9}
+    .choice{display:flex;gap:18px;flex-wrap:wrap;padding:12px 14px;border:1px solid #28588d;border-radius:11px;background:#061633}
+    .choice label{font-weight:500;display:flex;align-items:center;gap:8px}.choice input{width:auto;accent-color:#18bfff}
+    button{display:block;width:100%;margin-top:24px;border:1px solid #8ce5ff;border-radius:12px;padding:15px 20px;background:linear-gradient(100deg,#0879d6,#16c5ff);color:#03152d;font-size:17px;font-weight:850;letter-spacing:.02em;cursor:pointer;box-shadow:0 8px 26px #009dff44;transition:transform .15s,filter .15s}
+    button:hover{filter:brightness(1.1);transform:translateY(-1px)}
+    .note{font-size:13px;color:var(--muted);text-align:center;margin:15px 0 0}
+    footer{text-align:center;color:#7898b9;font-size:13px;margin:20px 0}
+    @media(max-width:680px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.wrap{margin-top:14px}.banner{border-radius:13px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="banner"><img src="assets/banner.webp" alt="Заявление на канцлера ледяного королевства"></div>
+    <div class="brand">QUIZ TEAM</div>
+    <p class="intro">Ледяное королевство ждёт достойных кандидатов. Заполните заявление внимательно и честно.</p>
+    <section class="card">
+      <h1>Анкета кандидата</h1>
+      <p class="sub">Заявление на пост канцлера</p>
+      <form id="application">
+        <div class="grid">
+          <div class="field"><label for="name">1. Как вас зовут?</label><input id="name" name="name" autocomplete="name" required placeholder="Ваше имя"></div>
+          <div class="field"><label for="age">2. Сколько вам лет?</label><input id="age" name="age" type="number" min="1" max="120" required placeholder="Ваш возраст"></div>
+          <div class="field"><label for="location">3. Где проживаете?</label><input id="location" name="location" required placeholder="Город / страна"></div>
+          <div class="field"><label for="clan">4. Сколько находитесь в клане?</label><input id="clan" name="clan" required placeholder="Например: 3 месяца"></div>
+          <div class="field wide"><label for="time">5. Сколько готовы уделять времени серверу?</label><input id="time" name="time" required placeholder="Например: 2–3 часа в день"></div>
+          <div class="field wide"><label for="about">6. Расскажите о себе</label><textarea id="about" name="about" required placeholder="Расскажите немного о себе..."></textarea></div>
+          <div class="field wide"><label for="reason">7. Почему вы хотите стать канцлером?</label><textarea id="reason" name="reason" required placeholder="Ваша мотивация..."></textarea></div>
+          <div class="field wide"><label>8. Готовы ли вы стать канцлером?</label><div class="choice"><label><input type="radio" name="ready" value="Да" required> Да</label><label><input type="radio" name="ready" value="Нет"> Нет</label></div></div>
+        </div>
+        <button type="submit">Отправить заявление</button>
+        <p class="note">Шаблон сайта готов. Отправка ответов в Telegram подключается отдельно — пока форма не отправляет данные.</p>
+      </form>
+    </section>
+    <footer>QUIZ TEAM · Ледяное королевство</footer>
+  </main>
+  <script>
+    document.getElementById('application').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Шаблон анкеты работает, но отправка в Telegram ещё не подключена. После настройки сервера заявления будут приходить боту.');
+    });
+  </script>
+</body>
+</html>
