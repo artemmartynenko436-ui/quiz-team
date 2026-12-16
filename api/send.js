@@ -24,6 +24,7 @@ export default async function handler(req, res) {
     `👑 <b>Почему хочет стать канцлером:</b>\n${esc(reason)}`,
     "",
     `❄️ <b>Готов стать канцлером:</b> ${esc(ready)}`
+ `🎮 <b>Discord:</b> ${esc(discord)}`
   ].join("\n");
 
   try {
